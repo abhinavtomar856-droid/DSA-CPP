@@ -32,7 +32,7 @@ void merge(int arr[],int low, int mid, int high){
 
 //Recursive Function
 void mergeSort(int arr[] ,int low, int high) {
-    if(low == high) {
+    if(low >= high) {
         return;
     }
     int mid = (low + high)/2;
@@ -44,7 +44,7 @@ void mergeSort(int arr[] ,int low, int high) {
 }
 
 int main() {
-    int arr[5] = {3,2,4,1,3};
+    int arr[5] = {5,2,4,1,3};
     mergeSort(arr ,0 ,4);
     for(int val : arr){
         cout << val << endl;

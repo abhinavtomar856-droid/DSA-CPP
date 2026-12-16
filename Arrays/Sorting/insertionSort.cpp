@@ -2,6 +2,8 @@
 #include <vector>
 using namespace std;
 
+//Time complexity = best case = O(N),Average and worst case = O(N^2);
+//Space complexity = O(1); 
 void insertionSort(vector<int> &arr,int n){
     for(int i=0;i<=n-1;i++){
         int j = i;
