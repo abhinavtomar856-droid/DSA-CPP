@@ -14,7 +14,6 @@ void insertionSort(vector<int> &arr,int n){
     };
 };
 
-
 int main() {
     vector <int> arr = {13,46,20,52,24,9};
     int n = arr.size();
