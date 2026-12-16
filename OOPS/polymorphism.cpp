@@ -40,7 +40,6 @@ int main () {
     return 0;
 }
 
-
 //Examples of run time polymorphism
 //Function Overrding
 //Base class
