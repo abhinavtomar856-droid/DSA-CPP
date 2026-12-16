@@ -31,18 +31,12 @@ int partition(vector<int> &nums,int low,int high){
             qs(nums,partIdx+1,high); 
         }
     }
-
-    void sortColors(vector<int>& nums) {
-        qs(nums,0,nums.size()-1);
-    };
-
-
-int main() {
+    
+    int main() {
     vector<int> nums = {45,23,1,56,7,8};
     qs(nums,0,nums.size()-1);
     for(int val : nums){
         cout << val << endl;
     }
-    
     return 0;
 }
