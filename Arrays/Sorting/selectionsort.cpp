@@ -2,6 +2,8 @@
 #include <vector>
 using namespace std;
 
+//Time Complexity = O(N^2);
+//Space Complexity = O(1);
 void SelectionSort(vector<int> &arr,int n){
     for(int i=0;i<=n-2;i++){
         int mini = i;
