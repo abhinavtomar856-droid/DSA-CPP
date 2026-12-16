@@ -2,6 +2,8 @@
 #include <vector>
 using namespace std;
 
+//Time Complexity = O(n logn);
+//Space Complexity = O(N);
 void merge(int arr[],int low, int mid, int high){
     vector<int> temp = {};
     int left = low;

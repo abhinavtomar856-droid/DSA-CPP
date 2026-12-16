@@ -1,6 +1,8 @@
 #include <bits/stdc++.h>
 using namespace std;
 
+//Time Complexity = O(n logn);
+//Space Complexity = O(1);
 int partition(vector<int> &nums,int low,int high){
         int i = low;
         int j = high;
