@@ -54,7 +54,7 @@ class maxHeap{
                 i = leftIndex;
             }
             else if(rightIndex < size && arr[rightIndex] > arr[i]){
-                swap(arr[leftIndex],arr[i]);
+                swap(arr[rightIndex],arr[i]);
                 i = rightIndex;
             }else{
                 return;
@@ -97,7 +97,6 @@ class maxHeap{
             heapify(arr,size,1);
         }
     }  
-
 
 int main() {
     maxHeap h;
