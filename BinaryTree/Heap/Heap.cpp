@@ -88,7 +88,6 @@ class maxHeap{
 
     void heapSort(int arr[],int n){
         int size = n;
-
         while(size>1){
             //Step-1 swap
             swap(arr[size],arr[1]);
