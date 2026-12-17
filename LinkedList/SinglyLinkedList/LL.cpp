@@ -130,6 +130,5 @@ int main() {
     LL.push_back(3);
     LL.push_back(4);
     cout << LL.search(6) << endl;
-
     return 0;
 }
