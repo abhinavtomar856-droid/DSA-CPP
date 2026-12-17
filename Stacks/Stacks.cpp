@@ -37,7 +37,6 @@ int main() {
         s.pop();
     }
     return 0;
-
 }
 
 #include <bits/stdc++.h>
@@ -50,6 +49,7 @@ public:
     void push(int val){
         ll.push_front()
     }
+
     void pop(){
        ll.pop_front();
     }
@@ -58,7 +58,7 @@ public:
         return ll.front();
        
     }
-
+    
     bool isEmpty(){
         if(ll.size() == 0){
             return true;
@@ -79,5 +79,4 @@ int main() {
         s.pop();
     }
     return 0;
-
 }
