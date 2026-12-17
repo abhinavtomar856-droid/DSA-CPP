@@ -101,7 +101,7 @@ public:
         if(head == NULL){
             cout << "Empty Linked List" << endl;
         }
-
+        
         Node* temp = head;
         int index = 0;
         while(temp != tail){
