@@ -80,6 +80,7 @@ class maxHeap{
             if(right <= n && arr[largest] < arr[right]){
                 largest = right;
             }
+            //Value updated
             if(largest != i){
                 swap(arr[largest],arr[i]);
                 heapify(arr,n,largest);
