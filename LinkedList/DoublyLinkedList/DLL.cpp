@@ -43,8 +43,8 @@ public:
             return;
         }
         else{
-            tail->next = newNode;
             newNode->prev = tail;
+            tail->next = newNode;
             tail = newNode;
         }
     }
