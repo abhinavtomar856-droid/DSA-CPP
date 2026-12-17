@@ -30,7 +30,7 @@ public:
         else{
             newNode->next = head;
             head = newNode;
-            tail->next = newNode;
+            tail->next = head;
         }
     }
 
@@ -85,33 +85,26 @@ public:
         delete temp;
     }
 
-    void print(){
-        if(head == NULL){
-            cout << "Empty Circular Linked List" << endl;
-            return;
-        }
-        cout << "Circular Linked List" << endl;
+    void print() {
+        if(head == NULL) return;
 
         cout << head->data << "->";
-        Node* temp = head;
-        temp = temp->next;
+        Node* temp = head->next;
 
-        while(temp!= head){
+        while(temp != head) {
             cout << temp->data << "->";
             temp = temp->next;
         }
+
         cout << temp->data << endl;
-    }
+    };
 };
 
 int main() {
     circularLinkedList cll;
-    cll.insertAtTail(1);
-    cll.insertAtTail(2);
-    cll.insertAtTail(3);
-    cll.insertAtTail(4);
+    cll.insertAtHead(1);
+    cll.insertAtHead(2);
+    cll.insertAtHead(3);
     cll.print(); 
-    cll.deleteAtTail();
-    cll.print();
     return 0;
-}
+};
