@@ -50,8 +50,8 @@ public:
             cout << "Linked List is empty" << endl;
             return;
         }
-
-        Node*temp = head;
+        //Create a temporary node
+        Node* temp = head;
         head = head->next;
         temp->next = NULL;
         delete temp;
