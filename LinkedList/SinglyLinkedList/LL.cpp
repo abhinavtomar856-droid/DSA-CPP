@@ -81,6 +81,7 @@ public:
             return;
         }
 
+        //Insert in the middle of the linked list
         Node* temp = head;
         for(int i=0;i<pos-1;i++){
             if(temp == NULL){
