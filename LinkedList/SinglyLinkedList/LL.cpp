@@ -71,6 +71,7 @@ public:
         tail = temp;
     }
 
+    //Time Complexity = best case = O(1) avg and worst case = O(n);
     void insert(int val,int pos){
         if(pos<0){
             cout << "Invalid Index" << endl;
@@ -95,6 +96,7 @@ public:
         temp->next = newNode;
     }
 
+    //Time Complexity = best case = O(1) avg and worst case = O(n);
     int search(int val){
         if(head == NULL){
             cout << "Empty Linked List" << endl;
@@ -114,6 +116,7 @@ public:
         return -1;
     }
 
+    //Time complexity = O(n);
     void printLL(){
         Node* temp = head;
         while(temp != NULL){
