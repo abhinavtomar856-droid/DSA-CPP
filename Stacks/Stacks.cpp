@@ -56,9 +56,8 @@ public:
 
     int top(){
         return ll.front();
-       
     }
-    
+
     bool isEmpty(){
         if(ll.size() == 0){
             return true;
