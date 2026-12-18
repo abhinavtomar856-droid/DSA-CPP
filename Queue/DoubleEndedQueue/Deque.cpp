@@ -8,6 +8,7 @@ int main(){
     dq.push_back(3);
     dq.push_front(4);
     dq.pop_back();
+    dq.pop_front();
 
     cout << dq.front() << " " << dq.back() << endl;
     return 0;
