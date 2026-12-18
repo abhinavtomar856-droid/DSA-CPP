@@ -70,6 +70,7 @@ class maxHeap{
 };
 
     void heapify(int arr[],int n,int i){
+            //For 1-based Indexing
             int largest = i;
             int left = 2*i ;
             int right = 2*i + 1;
@@ -92,8 +93,11 @@ class maxHeap{
         while(size>1){
             //Step-1 swap
             swap(arr[size],arr[1]);
-            size--;
+
             //Step-2
+            size--;
+            
+            //Step-3
             heapify(arr,size,1);
         }
     }  

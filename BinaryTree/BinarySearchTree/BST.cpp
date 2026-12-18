@@ -73,7 +73,6 @@ Node* delNode(Node* root,int val){
     if(root == NULL){
         return NULL;
     }
-
     if(val < root->data){
         root->left = delNode(root->left,val);
     }else if(val > root->data){
