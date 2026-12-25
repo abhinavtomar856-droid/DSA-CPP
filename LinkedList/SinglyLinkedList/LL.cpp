@@ -20,6 +20,7 @@ public:
         head = tail = NULL;
     }
 
+    //Time Complexity = O(1);
     void push_front(int val){
         Node* newNode = new Node(val);//Dynamic object
         //Linked list empty
@@ -33,6 +34,7 @@ public:
         }
     }
 
+    //Time Complexity = O(1);
     void push_back(int val){
         Node* newNode = new Node(val);
         if(head == NULL){
@@ -45,6 +47,7 @@ public:
         }
     }
 
+    //Time Complexity = O(1);
     void pop_front(){
         if(head == NULL){
             cout << "Linked List is empty" << endl;
@@ -57,7 +60,8 @@ public:
         delete temp;
     }
 
-    //When we have null pointer.
+    //When we have tail pointer.
+    //Time Complexity = O(N);
     void pop_back(){
         Node* temp = head;
         if(head == NULL){
