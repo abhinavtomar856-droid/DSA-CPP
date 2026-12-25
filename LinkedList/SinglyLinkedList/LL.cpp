@@ -57,6 +57,7 @@ public:
         delete temp;
     }
 
+    //When we have null pointer.
     void pop_back(){
         Node* temp = head;
         if(head == NULL){
@@ -70,6 +71,26 @@ public:
         delete tail;
         tail = temp;
     }
+    
+    //When we dont have tail pointer.
+    void pop_back(){
+        if(head == NULL){
+            cout << "Empty Linked List" << endl;
+            return;
+        }
+        //Linked List has only one node.
+        if(head->next == NULL){
+            delete head;
+            head->next = NULL;
+            return;
+        }
+        Node* temp = head;
+        while(temp->next->next != NULL){
+            temp = temp->next;
+        }
+        delete temp->next;
+        temp->next = NULL;
+    }
 
     //Time Complexity = best case = O(1) avg and worst case = O(n);
     void insert(int val,int pos){
@@ -81,7 +102,6 @@ public:
             push_front(val);
             return;
         }
-
         //Insert in the middle of the linked list
         Node* temp = head;
         for(int i=0;i<pos-1;i++){
@@ -101,7 +121,6 @@ public:
         if(head == NULL){
             cout << "Empty Linked List" << endl;
         }
-        
         Node* temp = head;
         int index = 0;
         while(temp != tail){
@@ -133,6 +152,8 @@ int main() {
     LL.push_back(2);
     LL.push_back(3);
     LL.push_back(4);
-    cout << LL.search(6) << endl;
+    LL.printLL();
+    LL.pop_back();
+    LL.printLL();
     return 0;
 }
