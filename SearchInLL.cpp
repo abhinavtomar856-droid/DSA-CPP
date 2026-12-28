@@ -23,6 +23,7 @@ public:
 
 class Solution {
 public:
+
     bool searchKey(ListNode* head, int key) {
         // Your code goes here
         ListNode* temp = head;
